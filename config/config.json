@@ -1,0 +1,16 @@
+{
+  "prefix": "!",
+  "moderation": {
+    "logChannelId": "1442562558018977942",
+    "warningLimit": 3,
+    "autoModKeywords": ["swear", "spam", "link", "zbi", "l7wa"]
+  },
+  "roles": {
+    "memberRoleId": "1442244022264660090",
+    "autoRoleIds": ["1442244022264660090", "1442244022264660090"]
+  },
+  "gaming": {
+    "apiBaseUrl": "#",
+    "apiKey": "YOUR_GAMING_API_KEY_HERE"
+  }
+}
